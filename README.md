@@ -1,13 +1,13 @@
-<h1 align="center">Hi 👋, I'm Fow</h1>
+<h1 align="center">Hi 👋, I'm Matin</h1>
 <h3 align="center"> Iam Professional retarded
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Masat0r&label=Profile%20views&color=0e75b6&style=flat" alt="oaaronn" /> </p>
 
 - 🔭 I’m currently working on **Amazon Card Generator**
 
-- 📫 How to reach me: Fow#5390  on discord 
+- 📫 How to reach me: you dont
 
-- ⚡ Fun fact Iam gonna give you up 
+- ⚡ Fun fact i like to run 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://discord.gg/3vjVqXsRV4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Not Atom#9822" height="30" width="40" /></a>
