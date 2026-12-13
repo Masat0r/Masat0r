@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm Matin</h1>
-<h3 align="center"> 
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Masat0r&label=Profile%20views&color=0e75b6&style=flat" alt="oaaronn" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=Masat0r&label=Profile%20views&color=0e75b6&style=flat" alt="oaaronn" /> </p>
 
 - 🔭 I’m currently working on **idk yet**
 
